@@ -1,0 +1,16 @@
+.env
+*.env
+.vscode
+*.vscode
+__pycache__/
+*__pycache__/
+*.py[cod]
+*$py.class
+results/outputs/
+results/logs/
+venv
+results/backups/
+*results
+
+
+
